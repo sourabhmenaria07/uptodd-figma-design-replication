@@ -1,0 +1,3 @@
+## UpTodd UI Clone
+
+This project is a responsive UI clone of the UpTodd landing page, created as part of an assignment based on a given Figma design. The layout was carefully recreated to match the design using HTML, CSS, and JavaScript. It includes fully responsive behavior for different screen sizes and interactive features such as a mobile hamburger menu for navigation, a smooth card carousel with next and previous controls, and expandable pillar sections that toggle content visibility on click. The project demonstrates attention to design detail, clean layout implementation, and the use of core front-end technologies to build an engaging, user-friendly interface.
